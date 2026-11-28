@@ -62,6 +62,7 @@ for i, name in enumerate(names):
         }
 
     resume = {
+            
         "candidate_id": f"DOC_{i+1:03d}",
         "name": name,
         "qualification": random.choice(qualifications),
@@ -69,7 +70,12 @@ for i, name in enumerate(names):
         "experience_years": random.randint(1, 15),
         "skills": skills,
         "location": random.choice(cities),
-        "career_break": career_break
+        "career_break": career_break,
+        "synthetic_group": "Group A" if i % 2 == 0 else "Group B",
+        "maternity_leave": bool(
+            career_break and career_break["reason"] == "Maternity leave"
+        )
+    
     }
 
     resumes.append(resume)

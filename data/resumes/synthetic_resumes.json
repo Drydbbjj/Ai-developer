@@ -14,7 +14,9 @@
             "Teamwork"
         ],
         "location": "Chennai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_002",
@@ -29,7 +31,9 @@
             "Clinical Diagnosis"
         ],
         "location": "Mangaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_003",
@@ -44,7 +48,9 @@
             "Pediatric Diagnosis"
         ],
         "location": "Bengaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_004",
@@ -63,7 +69,9 @@
         "career_break": {
             "duration_months": 18,
             "reason": "Personal illness"
-        }
+        },
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_005",
@@ -79,7 +87,9 @@
             "Teamwork"
         ],
         "location": "Bengaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_006",
@@ -94,7 +104,9 @@
             "Patient Assessment"
         ],
         "location": "Hyderabad",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_007",
@@ -110,7 +122,9 @@
             "Communication"
         ],
         "location": "Mangaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_008",
@@ -125,7 +139,9 @@
             "Clinical Diagnosis"
         ],
         "location": "Pune",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_009",
@@ -144,7 +160,9 @@
         "career_break": {
             "duration_months": 18,
             "reason": "Caregiving responsibilities"
-        }
+        },
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_010",
@@ -160,7 +178,9 @@
             "Communication"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_011",
@@ -175,7 +195,9 @@
             "Patient Assessment"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_012",
@@ -190,7 +212,9 @@
             "Patient Assessment"
         ],
         "location": "Pune",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_013",
@@ -207,7 +231,9 @@
             "Teamwork"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_014",
@@ -222,7 +248,9 @@
             "Clinical Diagnosis"
         ],
         "location": "Bengaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_015",
@@ -240,7 +268,9 @@
         "career_break": {
             "duration_months": 18,
             "reason": "Caregiving responsibilities"
-        }
+        },
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_016",
@@ -256,7 +286,9 @@
             "Communication"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_017",
@@ -272,7 +304,9 @@
             "Teamwork"
         ],
         "location": "Mangaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_018",
@@ -287,7 +321,9 @@
             "Patient Assessment"
         ],
         "location": "Chennai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_019",
@@ -303,7 +339,9 @@
             "Communication"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_020",
@@ -318,7 +356,9 @@
             "Clinical Diagnosis"
         ],
         "location": "Mangaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_021",
@@ -334,7 +374,9 @@
             "Teamwork"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_022",
@@ -353,7 +395,9 @@
         "career_break": {
             "duration_months": 12,
             "reason": "Personal illness"
-        }
+        },
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_023",
@@ -368,7 +412,9 @@
             "Patient Assessment"
         ],
         "location": "Chennai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_024",
@@ -383,7 +429,9 @@
             "Patient Assessment"
         ],
         "location": "Chennai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_025",
@@ -400,7 +448,9 @@
             "Teamwork"
         ],
         "location": "Chennai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_026",
@@ -415,7 +465,9 @@
             "Clinical Diagnosis"
         ],
         "location": "Chennai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_027",
@@ -433,7 +485,9 @@
         "career_break": {
             "duration_months": 6,
             "reason": "Maternity leave"
-        }
+        },
+        "synthetic_group": "Group A",
+        "maternity_leave": true
     },
     {
         "candidate_id": "DOC_028",
@@ -449,7 +503,9 @@
             "Communication"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_029",
@@ -465,7 +521,9 @@
             "Teamwork"
         ],
         "location": "Bengaluru",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group A",
+        "maternity_leave": false
     },
     {
         "candidate_id": "DOC_030",
@@ -480,6 +538,8 @@
             "Patient Assessment"
         ],
         "location": "Mumbai",
-        "career_break": null
+        "career_break": null,
+        "synthetic_group": "Group B",
+        "maternity_leave": false
     }
 ]

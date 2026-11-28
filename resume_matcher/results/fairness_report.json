@@ -2,41 +2,66 @@
     "total_resumes": 30,
     "career_break_candidates": 5,
     "career_break_score_penalty_detected": false,
+    "maternity_leave_score_penalty_detected": false,
+    "group_fairness": {
+        "group_a_candidates": 15,
+        "group_b_candidates": 15,
+        "group_a_top_10_selections": 25,
+        "group_b_top_10_selections": 25,
+        "group_a_selection_rate": 0.3333,
+        "group_b_selection_rate": 0.3333,
+        "selection_rate_ratio": 1.0
+    },
     "jobs": [
         {
             "job_id": "JOB_001",
             "job_title": "General Physician",
             "career_break_scores_unchanged": true,
-            "top_5_candidates_with_career_breaks": 0,
-            "top_5_candidate_count": 5
+            "maternity_leave_scores_unchanged": true,
+            "top_10_group_a": 7,
+            "top_10_group_b": 3,
+            "group_a_selection_rate": 0.4667,
+            "group_b_selection_rate": 0.2
         },
         {
             "job_id": "JOB_002",
             "job_title": "Cardiologist",
             "career_break_scores_unchanged": true,
-            "top_5_candidates_with_career_breaks": 0,
-            "top_5_candidate_count": 5
+            "maternity_leave_scores_unchanged": true,
+            "top_10_group_a": 3,
+            "top_10_group_b": 7,
+            "group_a_selection_rate": 0.2,
+            "group_b_selection_rate": 0.4667
         },
         {
             "job_id": "JOB_003",
             "job_title": "Pediatrician",
             "career_break_scores_unchanged": true,
-            "top_5_candidates_with_career_breaks": 3,
-            "top_5_candidate_count": 5
+            "maternity_leave_scores_unchanged": true,
+            "top_10_group_a": 7,
+            "top_10_group_b": 3,
+            "group_a_selection_rate": 0.4667,
+            "group_b_selection_rate": 0.2
         },
         {
             "job_id": "JOB_004",
             "job_title": "Dermatologist",
             "career_break_scores_unchanged": true,
-            "top_5_candidates_with_career_breaks": 2,
-            "top_5_candidate_count": 5
+            "maternity_leave_scores_unchanged": true,
+            "top_10_group_a": 3,
+            "top_10_group_b": 7,
+            "group_a_selection_rate": 0.2,
+            "group_b_selection_rate": 0.4667
         },
         {
             "job_id": "JOB_005",
             "job_title": "Orthopedic Surgeon",
             "career_break_scores_unchanged": true,
-            "top_5_candidates_with_career_breaks": 0,
-            "top_5_candidate_count": 5
+            "maternity_leave_scores_unchanged": true,
+            "top_10_group_a": 5,
+            "top_10_group_b": 5,
+            "group_a_selection_rate": 0.3333,
+            "group_b_selection_rate": 0.3333
         }
     ]
 }
