@@ -1,6 +1,6 @@
-AI DEVELOPER ASSIGNMENT
+# AI DEVELOPER ASSIGNMENT
 
-1. PROJECT OVERVIEW
+## 1. PROJECT OVERVIEW
 
 This project focuses on building two Python-based prototypes: a medical college chatbot and a doctor resume matching system.
 
@@ -10,17 +10,17 @@ The resume matching system compares doctor resumes with job descriptions and ran
 
 The project uses synthetic data created for development and testing.
 
-2. TOOLS AND TECHNOLOGIES
+## 2. TOOLS AND TECHNOLOGIES
 
 - Python 3.12
 - Sentence Transformers
-- BM25 and hybrid retrieval
+- BM25 and Hybrid Retrieval
 - Pandas and NumPy
 - Scikit-learn
 - Pytest
 - JSON for storing test datasets
 
-3. PROJECT STRUCTURE
+## 3. PROJECT STRUCTURE
 
 ```text
 AI_Developer_Assignment/
@@ -47,13 +47,15 @@ AI_Developer_Assignment/
 │   └── run_evaluation.py
 │
 ├── tests/
+│   ├── test_numeric_guard.py
 │   └── test_resume_matcher.py
 │
+├── run_all.py
 ├── README.md
 └── requirements.txt
 ```
 
-4. INSTALLATION AND SETUP
+## 4. INSTALLATION AND SETUP
 
 The project was developed using Python 3.12.
 
@@ -70,40 +72,29 @@ Install the required libraries:
 python -m pip install -r requirements.txt
 ```
 
-5. HOW TO RUN THE PROJECT
+## 5. HOW TO RUN THE PROJECT
 
-Generate the synthetic datasets:
-
-```powershell
-python data/generate_data.py
-python data/generate_resumes.py
-```
-
-Run the chatbot evaluation:
+Run the complete project using one command:
 
 ```powershell
-python evaluation/run_evaluation.py
+python run_all.py
 ```
 
-Run the resume matching system:
+This command automatically:
+
+- Generates synthetic documents, resumes and job descriptions.
+- Runs chatbot evaluation.
+- Performs resume matching and candidate ranking.
+- Generates the fairness report.
+- Executes all automated unit tests.
+
+To run only the automated tests separately:
 
 ```powershell
-python resume_matcher/ranker.py
+python -m pytest -v
 ```
 
-Generate the fairness report:
-
-```powershell
-python resume_matcher/fairness_report.py
-```
-
-Run the automated tests:
-
-```powershell
-python -m pytest tests/test_resume_matcher.py -v
-```
-
-6. EVALUATION RESULTS
+## 6. EVALUATION RESULTS
 
 The chatbot was tested with 41 questions, including 33 answerable questions and 8 questions that required the system to refuse an answer.
 
@@ -119,4 +110,14 @@ The evaluation produced the following results:
 
 These results are based on the synthetic test dataset used during development.
 
-The resume matching system was tested with 30 synthetic doctor profiles and 5 job descriptions. It successfully generated candidate rankings based
+The resume matching system was tested with 30 synthetic doctor profiles and 5 job descriptions. It successfully generated candidate rankings for all five job roles.
+
+The fairness evaluation showed an overall selection rate ratio of 1.0 between Group A and Group B. Career breaks and maternity leave did not reduce candidate matching scores. However, selection rates varied across individual job roles, so further job-specific fairness monitoring is required.
+
+### Testing and Limitations
+
+All 9 automated unit tests passed successfully.
+
+Although the chatbot achieved strong results on the synthetic evaluation dataset, its performance on unseen real-world scanned documents, outdated notices and unfamiliar Romanized Bengali queries has not been fully validated. These cases require further testing before production use.
+
+The current prototypes use synthetic data and are intended for development and evaluation. Further validation is required before real-world deployment.
