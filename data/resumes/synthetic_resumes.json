@@ -1,0 +1,485 @@
+[
+    {
+        "candidate_id": "DOC_001",
+        "name": "Aarav Sharma",
+        "qualification": "MBBS",
+        "specialty": "General Medicine",
+        "experience_years": 1,
+        "skills": [
+            "Patient Assessment",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Internal Medicine",
+            "Communication",
+            "Teamwork"
+        ],
+        "location": "Chennai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_002",
+        "name": "Priya Nair",
+        "qualification": "MBBS, MS",
+        "specialty": "Cardiology",
+        "experience_years": 4,
+        "skills": [
+            "ECG Interpretation",
+            "Cardiac Care",
+            "Patient Assessment",
+            "Clinical Diagnosis"
+        ],
+        "location": "Mangaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_003",
+        "name": "Rahul Mehta",
+        "qualification": "MBBS, MD",
+        "specialty": "Pediatrics",
+        "experience_years": 12,
+        "skills": [
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Assessment",
+            "Pediatric Diagnosis"
+        ],
+        "location": "Bengaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_004",
+        "name": "Ananya Rao",
+        "qualification": "MBBS",
+        "specialty": "Dermatology",
+        "experience_years": 10,
+        "skills": [
+            "Skin Diagnosis",
+            "Dermatological Procedures",
+            "Patient Consultation",
+            "Clinical Documentation",
+            "Communication"
+        ],
+        "location": "Pune",
+        "career_break": {
+            "duration_months": 18,
+            "reason": "Personal illness"
+        }
+    },
+    {
+        "candidate_id": "DOC_005",
+        "name": "Vikram Das",
+        "qualification": "MBBS",
+        "specialty": "Orthopedics",
+        "experience_years": 1,
+        "skills": [
+            "Fracture Management",
+            "Musculoskeletal Care",
+            "Surgical Assistance",
+            "Patient Assessment",
+            "Teamwork"
+        ],
+        "location": "Bengaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_006",
+        "name": "Sneha Iyer",
+        "qualification": "MBBS, MD",
+        "specialty": "Emergency Medicine",
+        "experience_years": 4,
+        "skills": [
+            "Emergency Care",
+            "Trauma Management",
+            "Critical Care",
+            "Patient Assessment"
+        ],
+        "location": "Hyderabad",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_007",
+        "name": "Karan Patel",
+        "qualification": "MBBS",
+        "specialty": "General Medicine",
+        "experience_years": 9,
+        "skills": [
+            "Patient Assessment",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Internal Medicine",
+            "Communication"
+        ],
+        "location": "Mangaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_008",
+        "name": "Meera Joshi",
+        "qualification": "MBBS, DNB",
+        "specialty": "Cardiology",
+        "experience_years": 4,
+        "skills": [
+            "ECG Interpretation",
+            "Cardiac Care",
+            "Patient Assessment",
+            "Clinical Diagnosis"
+        ],
+        "location": "Pune",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_009",
+        "name": "Arjun Reddy",
+        "qualification": "MBBS",
+        "specialty": "Pediatrics",
+        "experience_years": 13,
+        "skills": [
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Assessment",
+            "Pediatric Diagnosis",
+            "Teamwork"
+        ],
+        "location": "Mangaluru",
+        "career_break": {
+            "duration_months": 18,
+            "reason": "Caregiving responsibilities"
+        }
+    },
+    {
+        "candidate_id": "DOC_010",
+        "name": "Divya Menon",
+        "qualification": "MBBS, DNB",
+        "specialty": "Dermatology",
+        "experience_years": 6,
+        "skills": [
+            "Skin Diagnosis",
+            "Dermatological Procedures",
+            "Patient Consultation",
+            "Clinical Documentation",
+            "Communication"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_011",
+        "name": "Rohan Gupta",
+        "qualification": "MBBS, MD",
+        "specialty": "Orthopedics",
+        "experience_years": 4,
+        "skills": [
+            "Fracture Management",
+            "Musculoskeletal Care",
+            "Surgical Assistance",
+            "Patient Assessment"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_012",
+        "name": "Kavya Shah",
+        "qualification": "MBBS",
+        "specialty": "Emergency Medicine",
+        "experience_years": 2,
+        "skills": [
+            "Emergency Care",
+            "Trauma Management",
+            "Critical Care",
+            "Patient Assessment"
+        ],
+        "location": "Pune",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_013",
+        "name": "Aditya Kumar",
+        "qualification": "MBBS",
+        "specialty": "General Medicine",
+        "experience_years": 6,
+        "skills": [
+            "Patient Assessment",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Internal Medicine",
+            "Communication",
+            "Teamwork"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_014",
+        "name": "Pooja Shetty",
+        "qualification": "MBBS, MS",
+        "specialty": "Cardiology",
+        "experience_years": 13,
+        "skills": [
+            "ECG Interpretation",
+            "Cardiac Care",
+            "Patient Assessment",
+            "Clinical Diagnosis"
+        ],
+        "location": "Bengaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_015",
+        "name": "Nikhil Verma",
+        "qualification": "MBBS",
+        "specialty": "Pediatrics",
+        "experience_years": 15,
+        "skills": [
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Assessment",
+            "Pediatric Diagnosis"
+        ],
+        "location": "Pune",
+        "career_break": {
+            "duration_months": 18,
+            "reason": "Caregiving responsibilities"
+        }
+    },
+    {
+        "candidate_id": "DOC_016",
+        "name": "Ishita Bose",
+        "qualification": "MBBS",
+        "specialty": "Dermatology",
+        "experience_years": 9,
+        "skills": [
+            "Skin Diagnosis",
+            "Dermatological Procedures",
+            "Patient Consultation",
+            "Clinical Documentation",
+            "Communication"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_017",
+        "name": "Sanjay Pillai",
+        "qualification": "MBBS, MS",
+        "specialty": "Orthopedics",
+        "experience_years": 10,
+        "skills": [
+            "Fracture Management",
+            "Musculoskeletal Care",
+            "Surgical Assistance",
+            "Patient Assessment",
+            "Teamwork"
+        ],
+        "location": "Mangaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_018",
+        "name": "Neha Kulkarni",
+        "qualification": "MBBS",
+        "specialty": "Emergency Medicine",
+        "experience_years": 1,
+        "skills": [
+            "Emergency Care",
+            "Trauma Management",
+            "Critical Care",
+            "Patient Assessment"
+        ],
+        "location": "Chennai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_019",
+        "name": "Varun Sinha",
+        "qualification": "MBBS, MD",
+        "specialty": "General Medicine",
+        "experience_years": 13,
+        "skills": [
+            "Patient Assessment",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Internal Medicine",
+            "Communication"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_020",
+        "name": "Riya Kapoor",
+        "qualification": "MBBS",
+        "specialty": "Cardiology",
+        "experience_years": 14,
+        "skills": [
+            "ECG Interpretation",
+            "Cardiac Care",
+            "Patient Assessment",
+            "Clinical Diagnosis"
+        ],
+        "location": "Mangaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_021",
+        "name": "Manish Yadav",
+        "qualification": "MBBS",
+        "specialty": "Pediatrics",
+        "experience_years": 7,
+        "skills": [
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Assessment",
+            "Pediatric Diagnosis",
+            "Teamwork"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_022",
+        "name": "Aditi Mishra",
+        "qualification": "MBBS, MS",
+        "specialty": "Dermatology",
+        "experience_years": 3,
+        "skills": [
+            "Skin Diagnosis",
+            "Dermatological Procedures",
+            "Patient Consultation",
+            "Clinical Documentation",
+            "Communication"
+        ],
+        "location": "Mumbai",
+        "career_break": {
+            "duration_months": 12,
+            "reason": "Personal illness"
+        }
+    },
+    {
+        "candidate_id": "DOC_023",
+        "name": "Suresh Rao",
+        "qualification": "MBBS, MS",
+        "specialty": "Orthopedics",
+        "experience_years": 4,
+        "skills": [
+            "Fracture Management",
+            "Musculoskeletal Care",
+            "Surgical Assistance",
+            "Patient Assessment"
+        ],
+        "location": "Chennai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_024",
+        "name": "Tanvi Desai",
+        "qualification": "MBBS, MS",
+        "specialty": "Emergency Medicine",
+        "experience_years": 12,
+        "skills": [
+            "Emergency Care",
+            "Trauma Management",
+            "Critical Care",
+            "Patient Assessment"
+        ],
+        "location": "Chennai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_025",
+        "name": "Deepak Bhat",
+        "qualification": "MBBS",
+        "specialty": "General Medicine",
+        "experience_years": 10,
+        "skills": [
+            "Patient Assessment",
+            "Diagnosis",
+            "Clinical Documentation",
+            "Internal Medicine",
+            "Communication",
+            "Teamwork"
+        ],
+        "location": "Chennai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_026",
+        "name": "Shreya Das",
+        "qualification": "MBBS, MD",
+        "specialty": "Cardiology",
+        "experience_years": 9,
+        "skills": [
+            "ECG Interpretation",
+            "Cardiac Care",
+            "Patient Assessment",
+            "Clinical Diagnosis"
+        ],
+        "location": "Chennai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_027",
+        "name": "Akash Jain",
+        "qualification": "MBBS, DNB",
+        "specialty": "Pediatrics",
+        "experience_years": 7,
+        "skills": [
+            "Child Healthcare",
+            "Vaccination",
+            "Patient Assessment",
+            "Pediatric Diagnosis"
+        ],
+        "location": "Mumbai",
+        "career_break": {
+            "duration_months": 6,
+            "reason": "Maternity leave"
+        }
+    },
+    {
+        "candidate_id": "DOC_028",
+        "name": "Nandini Roy",
+        "qualification": "MBBS, MD",
+        "specialty": "Dermatology",
+        "experience_years": 11,
+        "skills": [
+            "Skin Diagnosis",
+            "Dermatological Procedures",
+            "Patient Consultation",
+            "Clinical Documentation",
+            "Communication"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_029",
+        "name": "Harish Naidu",
+        "qualification": "MBBS",
+        "specialty": "Orthopedics",
+        "experience_years": 4,
+        "skills": [
+            "Fracture Management",
+            "Musculoskeletal Care",
+            "Surgical Assistance",
+            "Patient Assessment",
+            "Teamwork"
+        ],
+        "location": "Bengaluru",
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_030",
+        "name": "Swati Patil",
+        "qualification": "MBBS, MS",
+        "specialty": "Emergency Medicine",
+        "experience_years": 7,
+        "skills": [
+            "Emergency Care",
+            "Trauma Management",
+            "Critical Care",
+            "Patient Assessment"
+        ],
+        "location": "Mumbai",
+        "career_break": null
+    }
+]

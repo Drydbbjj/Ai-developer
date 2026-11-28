@@ -1,0 +1,62 @@
+[
+    {
+        "job_id": "JOB_001",
+        "title": "General Physician",
+        "required_qualification": "MBBS",
+        "specialty": "General Medicine",
+        "minimum_experience": 2,
+        "required_skills": [
+            "Patient Assessment",
+            "Diagnosis",
+            "Clinical Documentation"
+        ]
+    },
+    {
+        "job_id": "JOB_002",
+        "title": "Cardiologist",
+        "required_qualification": "MBBS, MD",
+        "specialty": "Cardiology",
+        "minimum_experience": 3,
+        "required_skills": [
+            "ECG Interpretation",
+            "Cardiac Care",
+            "Patient Assessment"
+        ]
+    },
+    {
+        "job_id": "JOB_003",
+        "title": "Pediatrician",
+        "required_qualification": "MBBS",
+        "specialty": "Pediatrics",
+        "minimum_experience": 2,
+        "required_skills": [
+            "Child Healthcare",
+            "Vaccination",
+            "Pediatric Diagnosis"
+        ]
+    },
+    {
+        "job_id": "JOB_004",
+        "title": "Dermatologist",
+        "required_qualification": "MBBS, MD",
+        "specialty": "Dermatology",
+        "minimum_experience": 2,
+        "required_skills": [
+            "Skin Diagnosis",
+            "Patient Consultation",
+            "Dermatological Procedures"
+        ]
+    },
+    {
+        "job_id": "JOB_005",
+        "title": "Orthopedic Surgeon",
+        "required_qualification": "MBBS, MS",
+        "specialty": "Orthopedics",
+        "minimum_experience": 4,
+        "required_skills": [
+            "Fracture Management",
+            "Musculoskeletal Care",
+            "Surgical Assistance"
+        ]
+    }
+]

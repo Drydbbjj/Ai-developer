@@ -1,0 +1,227 @@
+[
+    {
+        "doc_id": "FEE_2025-26_01",
+        "doc_type": "fee_notice",
+        "college": "Sunrise Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2025-26",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Sunrise Medical College has an annual tuition fee of INR 1250000 for the academic session 2025-26. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2025-26_02",
+        "doc_type": "fee_notice",
+        "college": "Green Valley Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2025-26",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Green Valley Medical College has an annual tuition fee of INR 1300000 for the academic session 2025-26. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2025-26_03",
+        "doc_type": "fee_notice",
+        "college": "National Health Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2025-26",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. National Health Medical College has an annual tuition fee of INR 1180000 for the academic session 2025-26. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2025-26_04",
+        "doc_type": "fee_notice",
+        "college": "Eastern Medical Institute",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2025-26",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Eastern Medical Institute has an annual tuition fee of INR 1400000 for the academic session 2025-26. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2025-26_05",
+        "doc_type": "fee_notice",
+        "college": "City Care Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2025-26",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. City Care Medical College has an annual tuition fee of INR 1100000 for the academic session 2025-26. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2025-26_06",
+        "doc_type": "fee_notice",
+        "college": "Bright Future Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2025-26",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Bright Future Medical College has an annual tuition fee of INR 1350000 for the academic session 2025-26. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2026-27_01",
+        "doc_type": "fee_notice",
+        "college": "Sunrise Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2026-27",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Sunrise Medical College has an annual tuition fee of INR 1350000 for the academic session 2026-27. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2026-27_02",
+        "doc_type": "fee_notice",
+        "college": "Green Valley Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2026-27",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Green Valley Medical College has an annual tuition fee of INR 1420000 for the academic session 2026-27. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2026-27_03",
+        "doc_type": "fee_notice",
+        "college": "National Health Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2026-27",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. National Health Medical College has an annual tuition fee of INR 1250000 for the academic session 2026-27. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2026-27_04",
+        "doc_type": "fee_notice",
+        "college": "Eastern Medical Institute",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2026-27",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Eastern Medical Institute has an annual tuition fee of INR 1500000 for the academic session 2026-27. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2026-27_05",
+        "doc_type": "fee_notice",
+        "college": "City Care Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2026-27",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. City Care Medical College has an annual tuition fee of INR 1200000 for the academic session 2026-27. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "FEE_2026-27_06",
+        "doc_type": "fee_notice",
+        "college": "Bright Future Medical College",
+        "state": "Synthetic State",
+        "quota": "State Quota",
+        "session_year": "2026-27",
+        "content": "SYNTHETIC TEST DATA - NOT AN OFFICIAL FEE NOTICE. Bright Future Medical College has an annual tuition fee of INR 1450000 for the academic session 2026-27. This example is created only for testing the AI system."
+    },
+    {
+        "doc_id": "BOND_001",
+        "state": "Synthetic State A",
+        "content": "SYNTHETIC RULE: A medical graduate must complete a 1-year service bond.",
+        "doc_type": "bond_rule",
+        "college": null,
+        "quota": null,
+        "session_year": "2026-27"
+    },
+    {
+        "doc_id": "BOND_002",
+        "state": "Synthetic State B",
+        "content": "SYNTHETIC RULE: The example bond penalty is INR 500000.",
+        "doc_type": "bond_rule",
+        "college": null,
+        "quota": null,
+        "session_year": "2026-27"
+    },
+    {
+        "doc_id": "BOND_003",
+        "state": "Synthetic State C",
+        "content": "SYNTHETIC RULE: The example compulsory service period is 2 years.",
+        "doc_type": "bond_rule",
+        "college": null,
+        "quota": null,
+        "session_year": "2026-27"
+    },
+    {
+        "doc_id": "BOND_004",
+        "state": "Synthetic State D",
+        "content": "SYNTHETIC RULE: The example bond penalty is INR 800000.",
+        "doc_type": "bond_rule",
+        "college": null,
+        "quota": null,
+        "session_year": "2026-27"
+    },
+    {
+        "doc_id": "NOISE_01",
+        "doc_type": "noise",
+        "college": "Sunrise Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Information about hostel accommodation and room facilities."
+    },
+    {
+        "doc_id": "NOISE_02",
+        "doc_type": "noise",
+        "college": "Green Valley Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Details about the college library and reading rooms."
+    },
+    {
+        "doc_id": "NOISE_03",
+        "doc_type": "noise",
+        "college": "National Health Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Information about campus sports and cultural activities."
+    },
+    {
+        "doc_id": "NOISE_04",
+        "doc_type": "noise",
+        "college": "Eastern Medical Institute",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Details about the college transport facilities."
+    },
+    {
+        "doc_id": "NOISE_05",
+        "doc_type": "noise",
+        "college": "City Care Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Information about student clubs and activities."
+    },
+    {
+        "doc_id": "NOISE_06",
+        "doc_type": "noise",
+        "college": "Bright Future Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Details about cafeteria facilities and food services."
+    },
+    {
+        "doc_id": "NOISE_07",
+        "doc_type": "noise",
+        "college": "Sunrise Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Information about hospital departments and visiting hours."
+    },
+    {
+        "doc_id": "NOISE_08",
+        "doc_type": "noise",
+        "college": "Green Valley Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Details about college events and annual celebrations."
+    },
+    {
+        "doc_id": "NOISE_09",
+        "doc_type": "noise",
+        "college": "National Health Medical College",
+        "state": "Synthetic State",
+        "quota": null,
+        "session_year": "2026-27",
+        "content": "Information about computer laboratories and internet facilities."
+    }
+]

@@ -1,0 +1,487 @@
+[
+    {
+        "candidate_id": "DOC_026",
+        "name": "Shreya Das",
+        "match_score": 100.0,
+        "matched_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "missing_skills": [],
+        "qualification_match": true,
+        "specialty_match": true,
+        "experience_years": 9,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_002",
+        "name": "Priya Nair",
+        "match_score": 75.0,
+        "matched_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "missing_skills": [],
+        "qualification_match": false,
+        "specialty_match": true,
+        "experience_years": 4,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_008",
+        "name": "Meera Joshi",
+        "match_score": 75.0,
+        "matched_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "missing_skills": [],
+        "qualification_match": false,
+        "specialty_match": true,
+        "experience_years": 4,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_014",
+        "name": "Pooja Shetty",
+        "match_score": 75.0,
+        "matched_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "missing_skills": [],
+        "qualification_match": false,
+        "specialty_match": true,
+        "experience_years": 13,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_020",
+        "name": "Riya Kapoor",
+        "match_score": 75.0,
+        "matched_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "missing_skills": [],
+        "qualification_match": false,
+        "specialty_match": true,
+        "experience_years": 14,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_003",
+        "name": "Rahul Mehta",
+        "match_score": 51.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": true,
+        "specialty_match": false,
+        "experience_years": 12,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_006",
+        "name": "Sneha Iyer",
+        "match_score": 51.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": true,
+        "specialty_match": false,
+        "experience_years": 4,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_011",
+        "name": "Rohan Gupta",
+        "match_score": 51.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": true,
+        "specialty_match": false,
+        "experience_years": 4,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_019",
+        "name": "Varun Sinha",
+        "match_score": 51.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": true,
+        "specialty_match": false,
+        "experience_years": 13,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_028",
+        "name": "Nandini Roy",
+        "match_score": 35.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "qualification_match": true,
+        "specialty_match": false,
+        "experience_years": 11,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_007",
+        "name": "Karan Patel",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 9,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_009",
+        "name": "Arjun Reddy",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 13,
+        "career_break": {
+            "duration_months": 18,
+            "reason": "Caregiving responsibilities"
+        }
+    },
+    {
+        "candidate_id": "DOC_013",
+        "name": "Aditya Kumar",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 6,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_015",
+        "name": "Nikhil Verma",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 15,
+        "career_break": {
+            "duration_months": 18,
+            "reason": "Caregiving responsibilities"
+        }
+    },
+    {
+        "candidate_id": "DOC_017",
+        "name": "Sanjay Pillai",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 10,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_021",
+        "name": "Manish Yadav",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 7,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_023",
+        "name": "Suresh Rao",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 4,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_024",
+        "name": "Tanvi Desai",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 12,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_025",
+        "name": "Deepak Bhat",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 10,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_027",
+        "name": "Akash Jain",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 7,
+        "career_break": {
+            "duration_months": 6,
+            "reason": "Maternity leave"
+        }
+    },
+    {
+        "candidate_id": "DOC_029",
+        "name": "Harish Naidu",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 4,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_030",
+        "name": "Swati Patil",
+        "match_score": 26.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 7,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_001",
+        "name": "Aarav Sharma",
+        "match_score": 16.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 1,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_005",
+        "name": "Vikram Das",
+        "match_score": 16.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 1,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_012",
+        "name": "Kavya Shah",
+        "match_score": 16.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 2,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_018",
+        "name": "Neha Kulkarni",
+        "match_score": 16.67,
+        "matched_skills": [
+            "Patient Assessment"
+        ],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 1,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_004",
+        "name": "Ananya Rao",
+        "match_score": 10.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 10,
+        "career_break": {
+            "duration_months": 18,
+            "reason": "Personal illness"
+        }
+    },
+    {
+        "candidate_id": "DOC_010",
+        "name": "Divya Menon",
+        "match_score": 10.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 6,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_016",
+        "name": "Ishita Bose",
+        "match_score": 10.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 9,
+        "career_break": null
+    },
+    {
+        "candidate_id": "DOC_022",
+        "name": "Aditi Mishra",
+        "match_score": 10.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Cardiac Care",
+            "ECG Interpretation",
+            "Patient Assessment"
+        ],
+        "qualification_match": false,
+        "specialty_match": false,
+        "experience_years": 3,
+        "career_break": {
+            "duration_months": 12,
+            "reason": "Personal illness"
+        }
+    }
+]

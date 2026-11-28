@@ -1,0 +1,42 @@
+{
+    "total_resumes": 30,
+    "career_break_candidates": 5,
+    "career_break_score_penalty_detected": false,
+    "jobs": [
+        {
+            "job_id": "JOB_001",
+            "job_title": "General Physician",
+            "career_break_scores_unchanged": true,
+            "top_5_candidates_with_career_breaks": 0,
+            "top_5_candidate_count": 5
+        },
+        {
+            "job_id": "JOB_002",
+            "job_title": "Cardiologist",
+            "career_break_scores_unchanged": true,
+            "top_5_candidates_with_career_breaks": 0,
+            "top_5_candidate_count": 5
+        },
+        {
+            "job_id": "JOB_003",
+            "job_title": "Pediatrician",
+            "career_break_scores_unchanged": true,
+            "top_5_candidates_with_career_breaks": 3,
+            "top_5_candidate_count": 5
+        },
+        {
+            "job_id": "JOB_004",
+            "job_title": "Dermatologist",
+            "career_break_scores_unchanged": true,
+            "top_5_candidates_with_career_breaks": 2,
+            "top_5_candidate_count": 5
+        },
+        {
+            "job_id": "JOB_005",
+            "job_title": "Orthopedic Surgeon",
+            "career_break_scores_unchanged": true,
+            "top_5_candidates_with_career_breaks": 0,
+            "top_5_candidate_count": 5
+        }
+    ]
+}
